@@ -1,0 +1,88 @@
+{
+  "name": "ai-agent-skills-library",
+  "version": "1.0.0",
+  "description": "Curated, production-ready skills for AI agents. Framework-agnostic Markdown playbooks with triggers, workflows, output contracts, and guardrails.",
+  "license": "MIT",
+  "skills": [
+    {
+      "id": "deep-research",
+      "name": "Deep Research",
+      "category": "research",
+      "version": "1.0.0",
+      "difficulty": "advanced",
+      "description": "Multi-source investigation that produces cited, confidence-scored research briefs.",
+      "path": "skills/research/deep-research/SKILL.md",
+      "tags": ["research", "citations", "analysis", "web"]
+    },
+    {
+      "id": "fact-checker",
+      "name": "Fact Checker",
+      "category": "research",
+      "version": "1.0.0",
+      "difficulty": "intermediate",
+      "description": "Verifies claims against primary sources and returns a verdict with an evidence chain.",
+      "path": "skills/research/fact-checker/SKILL.md",
+      "tags": ["verification", "misinformation", "claims"]
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Code Reviewer",
+      "category": "coding",
+      "version": "1.0.0",
+      "difficulty": "advanced",
+      "description": "Senior-engineer PR reviews with severity labels and concrete trigger cases.",
+      "path": "skills/coding/code-reviewer/SKILL.md",
+      "tags": ["code-review", "pull-request", "quality"]
+    },
+    {
+      "id": "debugger",
+      "name": "Debugger",
+      "category": "coding",
+      "version": "1.0.0",
+      "difficulty": "advanced",
+      "description": "Systematic root-cause debugging with regression tests.",
+      "path": "skills/coding/debugger/SKILL.md",
+      "tags": ["debugging", "root-cause", "testing"]
+    },
+    {
+      "id": "data-analyst",
+      "name": "Data Analyst",
+      "category": "data",
+      "version": "1.0.0",
+      "difficulty": "intermediate",
+      "description": "Raw data to defensible insight, with data-quality checks and honest caveats.",
+      "path": "skills/data/data-analyst/SKILL.md",
+      "tags": ["data", "sql", "statistics", "reporting"]
+    },
+    {
+      "id": "technical-writer",
+      "name": "Technical Writer",
+      "category": "writing",
+      "version": "1.0.0",
+      "difficulty": "beginner",
+      "description": "Task-first documentation, READMEs, and tutorials with runnable examples.",
+      "path": "skills/writing/technical-writer/SKILL.md",
+      "tags": ["documentation", "readme", "tutorials"]
+    },
+    {
+      "id": "workflow-automator",
+      "name": "Workflow Automator",
+      "category": "automation",
+      "version": "1.0.0",
+      "difficulty": "advanced",
+      "description": "Failure-first automation design: idempotency, retries, DLQs, human gates.",
+      "path": "skills/automation/workflow-automator/SKILL.md",
+      "tags": ["automation", "integrations", "reliability"]
+    },
+    {
+      "id": "security-auditor",
+      "name": "Security Auditor",
+      "category": "security",
+      "version": "1.0.0",
+      "difficulty": "advanced",
+      "description": "Defensive threat modeling and OWASP-style vulnerability review.",
+      "path": "skills/security/security-auditor/SKILL.md",
+      "tags": ["security", "owasp", "threat-modeling"]
+    }
+  ]
+}
